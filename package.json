@@ -1,0 +1,65 @@
+{
+  "name": "@webship-js/mantisbt-steps",
+  "version": "2.0.0",
+  "description": "Cucumber step definitions for MantisBT, the open-source issue tracker, a pack for webship-js (Playwright and Cucumber): logging in and out, reporting an issue in a category, one issue with its notes, tags, assignee, status from new to closed and reopened, files, relationships and monitors, the issue list and its search, My View, the change log, the roadmap and the summary, and what a viewer or a reporter may not do.",
+  "main": "tests/step-definitions/mantisbt-helpers.js",
+  "files": [
+    "tests/step-definitions/",
+    "tests/features/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "cucumber-js --config cucumber.js",
+    "test:dry": "cucumber-js --config cucumber.js --dry-run",
+    "test:examples": "node tests/check-examples.js",
+    "test:paths": "node tests/check-paths.js",
+    "test:must-fail": "node tests/check-must-fail.js",
+    "test:chromium": "BROWSER=chromium cucumber-js --config cucumber.js",
+    "test:firefox": "BROWSER=firefox cucumber-js --config cucumber.js",
+    "test:webkit": "BROWSER=webkit cucumber-js --config cucumber.js",
+    "test:headed": "HEADLESS=false cucumber-js --config cucumber.js",
+    "generate-reports": "generate-reports",
+    "test:fast": "SLOW_MO=0 cucumber-js --config cucumber.js"
+  },
+  "keywords": [
+    "webship-js",
+    "mantisbt",
+    "issue-tracker",
+    "bug-tracker",
+    "issues",
+    "cucumber",
+    "cucumber-js",
+    "playwright",
+    "bdd",
+    "gherkin",
+    "step-definitions",
+    "e2e-testing"
+  ],
+  "author": "Webship.co",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/webship/mantisbt-steps.git"
+  },
+  "bugs": {
+    "url": "https://github.com/webship/mantisbt-steps/issues"
+  },
+  "homepage": "https://github.com/webship/mantisbt-steps#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">= 24.0"
+  },
+  "peerDependencies": {
+    "webship-js": "^2.0.16"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.0",
+    "webship-js": "^2.0.17"
+  },
+  "overrides": {
+    "@cucumber/cucumber": "^12"
+  }
+}
