@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/mantisbt-steps",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cucumber step definitions for MantisBT, the open-source issue tracker, a pack for webship-js (Playwright and Cucumber): logging in and out, reporting an issue in a category, one issue with its notes, tags, assignee, status from new to closed and reopened, files, relationships and monitors, the issue list and its search, My View, the change log, the roadmap and the summary, and what a viewer or a reporter may not do.",
   "main": "tests/step-definitions/mantisbt-helpers.js",
   "files": [
@@ -37,6 +37,10 @@
     "e2e-testing"
   ],
   "author": "Webship.co",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",

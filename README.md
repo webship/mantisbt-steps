@@ -274,6 +274,10 @@ that cannot fail proves nothing.
 The logo is MantisBT's own, `images/mantis_logo.png` of the MantisBT 2.29.0 release, unmodified. The name and the mark
 are MantisBT's. It names the platform the pack tests.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT (see `LICENSE`). MantisBT itself is GPL-2.0: the pack drives a running site and carries none of its code. Its
