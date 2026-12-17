@@ -4,6 +4,10 @@
 
 [![Test](https://github.com/webship/mantisbt-steps/actions/workflows/test.yml/badge.svg)](https://github.com/webship/mantisbt-steps/actions/workflows/test.yml)
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/mantisbt-steps) · [GitHub](https://github.com/webship/mantisbt-steps) · [Issues](https://github.com/webship/mantisbt-steps/issues) · [Releases](https://github.com/webship/mantisbt-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/mantisbt-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for testing MantisBT, the open-source issue tracker, with
 [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser automation harness built on Playwright and
 Cucumber-js. The pack covers what an issue goes through:
@@ -136,6 +140,16 @@ npx cucumber-js tests/features/issues.feature     # one feature
 CUCUMBER_TAGS=@views npx cucumber-js              # one tag
 ```
 
+## Install
+
+```bash
+npm install --save-dev webship-js @webship-js/mantisbt-steps
+```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-mantisbt`](https://webship.co/docs/webship-workspace/1.0.x/plugins/mantisbt) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-mantisbt#install).
+
 ## Steps
 
 ### Projects
@@ -217,6 +231,20 @@ own step only.
 - MantisBT locks an account after 5 failed logins in a row (`max_failed_login_count`), until an administrator unlocks
   it (Manage Users, Reset Password) or the Workspace's `cmd-tools-add-users.sh <site> mantisbt` gives the accounts
   back their values. A suite tries a wrong password once.
+
+## Users and roles
+
+The accounts this suite signs in as, each with a real role of MantisBT (the build makes them with its own tools).
+
+| User | Role in MantisBT | What they can do |
+| --- | --- | --- |
+| `manager` | manager | Project management, summary |
+| `developer` | developer | Assigns and resolves |
+| `updater` | updater | Updates issues |
+| `reporter` | reporter | Reports issues |
+| `viewer` | viewer | Reads only |
+
+Roles as MantisBT documents them: https://mantisbt.org/docs/master/en-US/Admin_Guide/html-desktop/#admin.user.access
 
 ## Test users
 
